@@ -1,6 +1,6 @@
 # Bayesian Personalized Reference Models
 
-Code for **Bayesian Personalized Reference Models for Correlated and Repeated Biomarker Measurements** (MIDL 2027). The package reproduces the manuscript's Gaussian simulations and biomedical comparisons from user-supplied inputs.
+Code for **Bayesian Personalized Reference Models for Correlated and Repeated Biomarker Measurements**, submitted to MIDL 2027.
 
 ## Installation and numerical study
 
